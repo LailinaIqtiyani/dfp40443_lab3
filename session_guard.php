@@ -1,6 +1,6 @@
 <?php
 
-const TIMEOUT = 900; // 10 saat untuk ujian
+const TIMEOUT = 900; // 15 menit sebelum sesi tamat
 
 date_default_timezone_set('Asia/Kuala_Lumpur');
 
